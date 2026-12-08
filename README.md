@@ -16,4 +16,4 @@ bounty "The strongest checkers engine in 4 KB of Python".
   keeps its depth without flag-falling on slow CPUs.
 - Opening book for White's first replies after the three-move ballot.
 
-main.py is a packed (lzma) build of the readable source; 3,948 bytes.
+main.py is a packed (lzma) build of the readable source; 4,091 bytes.
