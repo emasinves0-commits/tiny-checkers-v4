@@ -1,5 +1,11 @@
 # Tiny Checkers Engine — 4 KB of Python (v4 revision)
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/emasinves0-commits/tiny-checkers-v4/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/emasinves0-commits/tiny-checkers-v4/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+Bounty page: https://make.fun/bounty/tiny-checkers-01-run-20261201
+
 Checkers engine (8x8 English draughts, OpenSpiel rules) for the make.fun
 bounty "The strongest checkers engine in 4 KB of Python".
 
@@ -16,4 +22,4 @@ bounty "The strongest checkers engine in 4 KB of Python".
   keeps its depth without flag-falling on slow CPUs.
 - Opening book for White's first replies after the three-move ballot.
 
-main.py is a packed (lzma) build of the readable source; 4,091 bytes.
+main.py is a packed (lzma) build of the readable source; 4,089 bytes.
