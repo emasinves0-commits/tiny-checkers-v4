@@ -12,8 +12,8 @@ bounty "The strongest checkers engine in 4 KB of Python".
   centre, back-rank guard, king centralisation), a trade term, and a
   king-endgame corner-driving term.
 - Revision v4: node budget recalibrated to the trial clock (15 s/game,
-  360 s/trial) — total budget 6.5M nodes with per-move caps, so the engine
+  360 s/trial) — total budget 5.5M nodes with per-move caps, so the engine
   keeps its depth without flag-falling on slow CPUs.
 - Opening book for White's first replies after the three-move ballot.
 
-main.py is a packed (lzma) build of the readable source; 3,944 bytes.
+main.py is a packed (lzma) build of the readable source; 3,948 bytes.
